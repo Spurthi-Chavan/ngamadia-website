@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>N. Gamadia & Co. — About Us</title>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="css/style.css">
+  
+  <!-- SEO Meta -->
+  <meta name="description" content="Learn about N. Gamadia & Co., a trusted Chartered Accountants firm specializing in financial advisory, taxation, and debt restructuring services since 1995." />
+  <meta name="author" content="N. Gamadia & Co." />
+  
+  <!-- Open Graph (for social media) -->
+  <meta property="og:title" content="About N. Gamadia & Co. — Chartered Accountants" />
+  <meta property="og:description" content="Trusted financial advisory and chartered accountancy services since 1995." />
+  <meta property="og:image" content="https://www.ngamadia.com/assets/images/og-image.jpg" />
+  <meta property="og:url" content="https://www.ngamadia.com/about-ngamadia.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* Reset and Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+    
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+    
+    ul {
+      list-style: none;
+    }
+    
+    /* Top Bar */
+    .topbar {
+      background-color: #1a3a5f;
+      color: white;
+      padding: 8px 0;
+      font-size: 14px;
+    }
+    
+    .topbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .topbar-contact a {
+      margin-right: 20px;
+    }
+    
+    .topbar-contact i, .topbar-social i {
+      margin-right: 5px;
+    }
+    
+    .topbar-social a {
+      margin-left: 15px;
+    }
+    
+   
+    /* Section Styles */
+    .section {
+      padding: 80px 0;
+    }
+    
+    .section.alt {
+      background-color: #f9fafc;
+    }
+    
+    .section-head {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    
+    .section-head h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px;
+      margin-bottom: 15px;
+      color: #1a3a5f;
+    }
+    
+    .section-head p {
+      max-width: 600px;
+      margin: 0 auto;
+      color:white;
+    }
+    
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+    
+    .media img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+    
+    h3 {
+      font-size: 24px;
+      margin-bottom: 20px;
+      color: #1a3a5f;
+    }
+    
+    p {
+      margin-bottom: 20px;
+      color: #555;
+    }
+    
+    .card {
+      background-color: #f5f7fa;
+      border-left: 4px solid #1a3a5f;
+      padding: 20px;
+      border-radius: 4px;
+      margin-top: 30px;
+    }
+    
+    .card p {
+      margin-bottom: 10px;
+      font-style: italic;
+    }
+    
+    .card strong {
+      color: #1a3a5f;
+    }
+    
+    /* Stats Section */
+    .stats-section {
+      background-color: #1a3a5f;
+      color: white;
+      padding: 60px 0;
+    }
+    
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+      text-align: center;
+    }
+    
+    .stat-item {
+      padding: 20px;
+    }
+    
+    .stat-number {
+      font-size: 48px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      font-family: 'Playfair Display', serif;
+    }
+    
+    .stat-label {
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    
+    /* Footer */
+    .footer {
+      background-color: #1a3a5f;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+    
+    /* Back to Top */
+    .back-to-top {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 50px;
+      height: 50px;
+      background-color: #1a3a5f;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    }
+    .text{
+      color: white;
+    }
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+    
+    /* Responsive Styles */
+    @media (max-width: 992px) {
+      .grid-2,
+      .grid-4 {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .nav-toggle {
+        display: flex;
+      }
+      
+      .nav {
+        position: fixed;
+        top: 0;
+        right: -300px;
+        width: 300px;
+        height: 100vh;
+        background-color: white;
+        flex-direction: column;
+        padding: 80px 20px 30px;
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+        transition: right 0.3s;
+        overflow-y: auto;
+      }
+      
+      .nav.active {
+        right: 0;
+      }
+      
+      .nav li {
+        margin: 15px 0;
+      }
+      
+      .dropdown-menu {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        margin-left: 15px;
+        display: none;
+      }
+      
+      .has-dropdown:hover .dropdown-menu {
+        display: block;
+      }
+      
+      .grid-2,
+      .grid-4 {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+      
+      .brand-name {
+        font-size: 18px;
+      }
+    }
+    
+    @media (max-width: 576px) {
+      .topbar .container {
+        flex-direction: column;
+        gap: 10px;
+      }
+      
+      .topbar-contact, .topbar-social {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+       
+    }
+
+    
+  </style>
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-contact">
+        <a href="tel:+912012345678"><i class="fas fa-phone"></i> +91 20 1234 5678</a>
+        <a href="mailto:info@ngamadia.com"><i class="fas fa-envelope"></i> info@ngamadia.com</a>
+      </div>
+      <div class="topbar-social">
+        <a href="https://facebook.com/ngamadiaco" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://twitter.com/ngamadiaco" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://linkedin.com/company/ngamadiaco" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://instagram.com/ngamadiaco" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+
+ <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-logo">NG</div>
+          <div class="brand-text">
+            <div class="brand-name">N. Gamadia & Co.</div>
+            <div class="brand-tagline">CHARTERED ACCOUNTANTS</div>
+          </div>
+        </a>
+        <button class="nav-toggle" id="navToggle">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav" id="nav">
+          <li><a href="index.html">Home</a></li>
+
+          <!-- About Dropdown -->
+          <li class="has-dropdown">
+            <a href="#" class="menu-item" class="menu-item active">About <i class="fas fa-caret-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="About.N.Gamadia & Co.html">About N.Gamadia & Co</a></li>
+              <li><a href="why-ngc.html">Why NGC</a></li>
+              <li><a href="management.html">Management</a></li>
+              <li><a href="team.html">Our Team</a></li>
+            </ul>
+          </li>
+
+          <!-- Services Dropdown (as shown in the image) -->
+          <li class="has-dropdown">
+            <a href="service.html">Services <i class="fas fa-caret-down"></i></a>
+            <div class="dropdown-menu services-dropdown">
+              <div class="dropdown-col">
+                <h4>Services</h4>
+                <ul>
+                  <li><a href="#"><i class="fas fa-chart-pie"></i> Audit & Assessment</a></li>
+                  <li><a href="#"><i class="fas fa-sync-alt"></i> Transform</a></li>
+                  <li><a href="#"><i class="fas fa-calculator"></i> Accounting Advisory Services</a></li>
+                  <li><a href="#"><i class="fas fa-hand-holding-usd"></i> Finance & Transaction Advisory Services</a></li>
+                </ul>
+              </div>
+              <div class="dropdown-col">
+                <h4>More Services</h4>
+                <ul>
+                  <li><a href="FEMA and RBI Regulations.html"><i class="fas fa-balance-scale"></i> FEMA & RBI Regulations</a></li>
+                  <li><a href="gst-services.html"><i class="fas fa-file-invoice-dollar"></i> GST _services</a></li>
+                  <li><a href="other _services.html"><i class="fas fa-cogs"></i> Other Services</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li><a href="team.html">Team</a></li>
+          <li><a href="clients.html">Clients</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+  
+   <!--hero section-->
+  <section class="hero hero-contact">
+    <div class="container">
+      <div class="section-head">
+        <h1>About N. Gamadia</h1>
+        <p class="text">Since its inception in 1995, N. Gamadia has been at the forefront of financial advisory, tax consulting, and debt restructuring in India.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About N. Gamadia Section -->
+  <section class="section" id="about-ngamadia">
+    <div class="container">
+      <div class="grid-2">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80" alt="Professional Consulting">
+        </div>
+        <div>
+          <h3>Building Trust Through Expertise</h3>
+          <p>N. Gamadia has built a reputation for guiding businesses and individuals through complex financial landscapes. With decades of experience, he emphasizes ethical practices, innovative solutions, and strong client relationships.</p>
+          <p>His leadership philosophy is rooted in integrity, transparency, and commitment to client success. By combining financial expertise with practical insight, N. Gamadia continues to inspire excellence within the firm.</p>
+          <div class="card">
+            <p>"True financial leadership is not just about solving problems — it's about creating sustainable opportunities for the future."</p>
+            <p><strong>N. Gamadia,</strong> Principal Partner</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="grid-4">
+        <div class="stat-item">
+          <div class="stat-number" data-count="25">25</div>
+          <div class="stat-label">Years of Excellence</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="350">350</div>
+          <div class="stat-label">Clients Served</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="1200">1200</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="15">15</div>
+          <div class="stat-label">Expert Team Members</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2023 N. Gamadia & Co. Chartered Accountants. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <a href="#" class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+
+  <!-- JS -->
+  <script>
+    // Navigation Toggle
+    const navToggle = document.getElementById('navToggle');
+    const nav = document.getElementById('nav');
+    
+    navToggle.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+    
+    // Back to Top Button
+    const backToTop = document.getElementById('backToTop');
+    
+    window.addEventListener('scroll', () => {
+      if (window.pageYOffset > 300) {
+        backToTop.classList.add('visible');
+      } else {
+        backToTop.classList.remove('visible');
+      }
+    });
+    
+    backToTop.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    
+    // Counter Animation for Stats
+    const statNumbers = document.querySelectorAll('.stat-number');
+    let counted = false;
+    
+    function animateCounters() {
+      if (counted) return;
+      
+      const statsSection = document.querySelector('.stats-section');
+      const statsSectionTop = statsSection.offsetTop;
+      const scrollPosition = window.scrollY + window.innerHeight;
+      
+      if (scrollPosition > statsSectionTop + 100) {
+        statNumbers.forEach(stat => {
+          const target = parseInt(stat.getAttribute('data-count'));
+          const duration = 2000; // 2 seconds
+          const increment = target / (duration / 16); // 16ms per frame (~60fps)
+          let current = 0;
+          
+          const timer = setInterval(() => {
+            current += increment;
+            if (current >= target) {
+              stat.textContent = target;
+              clearInterval(timer);
+            } else {
+              stat.textContent = Math.floor(current);
+            }
+          }, 16);
+        });
+        
+        counted = true;
+      }
+    }
+    
+    window.addEventListener('scroll', animateCounters);
+    // Trigger on load if stats are already in view
+    setTimeout(animateCounters, 500);
+  </script>
+</body>
+</html>

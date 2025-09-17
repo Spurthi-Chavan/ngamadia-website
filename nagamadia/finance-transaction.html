@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finance & Transaction Advisory Services | N. Gamadia & Co.</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #333;
+      line-height: 1.6;
+    }
+    
+     h2, h3, h4, h5, h6 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      color: #234370;
+      margin-bottom: 20px;
+    }
+    
+    h1{
+      color:white
+    }
+    
+    a {
+      color: #234370;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+    
+    a:hover {
+      color: #6c9743;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    
+    /* Top Bar */
+    .topbar {
+      background: #234370;
+      color: white;
+      padding: 10px 0;
+      font-size: 14px;
+    }
+    
+    .topbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .topbar-contact a {
+      color: white;
+      margin-right: 20px;
+    }
+    
+    .topbar-social a {
+      color: white;
+      margin-left: 15px;
+    }
+    
+    
+  
+    
+    /* Service Cards */
+    .service-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin: 40px 0;
+    }
+    
+    .service-card {
+      background: #f8f9fa;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease;
+    }
+    
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .service-card h3 {
+      color: #234370;
+      font-size: 20px;
+      margin-bottom: 15px;
+    }
+    
+    .service-card p {
+      color: #555;
+      line-height: 1.6;
+    }
+    
+    /* Footer */
+    footer {
+      background: #234370;
+      color: white;
+      padding: 60px 0 20px;
+    }
+    
+    .footer-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-bottom: 40px;
+    }
+    
+    .footer-section h3 {
+      color: white;
+      margin-bottom: 20px;
+      font-size: 18px;
+    }
+    
+    .footer-section p, .footer-section li {
+      margin-bottom: 10px;
+      color: rgba(255,255,255,0.8);
+    }
+    
+    .footer-section ul {
+      list-style: none;
+      padding: 0;
+    }
+    
+    .footer-section a {
+      color: rgba(255,255,255,0.8);
+    }
+    
+    .footer-section a:hover {
+      color: white;
+    }
+    
+    .footer-bottom {
+      text-align: center;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      color: rgba(255,255,255,0.6);
+    }
+    
+    /* Back to Top */
+    .back-to-top {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 40px;
+      height: 40px;
+      background: #234370;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    
+    .back-to-top.visible {
+      opacity: 1;
+    }
+    
+   
+    
+    @media (max-width: 768px) {
+      .topbar .container {
+        flex-direction: column;
+        gap: 10px;
+      }
+      
+      .hero {
+        padding: 60px 0;
+      }
+      
+      .hero h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-contact">
+        <a href="tel:+919825205794"><i class="fas fa-phone"></i> +91 98252 05794</a>
+        <a href="mailto:info@ngamadia.com"><i class="fas fa-envelope"></i> info@ngamadia.com</a>
+      </div>
+      <div class="topbar-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-logo">NG</div>
+          <div class="brand-text">
+            <div class="brand-name">N. Gamadia & Co.</div>
+            <div class="brand-tagline">CHARTERED ACCOUNTANTS</div>
+          </div>
+        </a>
+        <button class="nav-toggle" id="navToggle">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav" id="nav">
+          <li><a href="index.html">Home</a></li>
+
+          <!-- About Dropdown -->
+          <li class="has-dropdown">
+            <a href="#" class="menu-item" class="menu-item active">About <i class="fas fa-caret-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="About.N.Gamadia & Co.html">About N.Gamadia & Co</a></li>
+              <li><a href="why-ngc.html">Why NGC</a></li>
+              <li><a href="management.html">Management</a></li>
+              <li><a href="team.html">Our Team</a></li>
+            </ul>
+          </li>
+
+          <!-- Services Dropdown (as shown in the image) -->
+<li class="has-dropdown">
+  <a href="service.html">Services <i class="fas fa-caret-down"></i></a>
+  <div class="dropdown-menu services-dropdown">
+    <div class="dropdown-col">
+      <h4>Services</h4>
+      <ul>
+        <!-- updated href -->
+        <li><a href="audit-assurance.html"><i class="fas fa-chart-pie"></i> Audit & Assurance</a></li>
+        <li><a href="Taxation.html"><i class="fas fa-sync-alt"></i> Taxation</a></li>
+        <li><a href="accounting-advisory.html"><i class="fas fa-calculator"></i> Accounting Advisory Services</a></li>
+        <li><a href="finance-transaction.html"><i class="fas fa-hand-holding-usd"></i> Finance & Transaction Advisory Services</a></li>
+      </ul>
+    </div>
+    <div class="dropdown-col">
+      <h4>More Services</h4>
+      <ul>
+        <li><a href="FEMA and RBI Regulations.html"><i class="fas fa-balance-scale"></i> FEMA & RBI Regulations</a></li>
+                  <li><a href="gst-services.html"><i class="fas fa-file-invoice-dollar"></i> GST _services</a></li>
+                  <li><a href="other _services.html"><i class="fas fa-cogs"></i> Other Services</a></li>
+      </ul>
+    </div>
+  </div>
+</li>
+
+
+          <li><a href="team.html">Team</a></li>
+          <li><a href="clients.html">Clients</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+  <!-- Hero Section -->
+  <section class="hero hero-service">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Finance & Transaction Advisory Services</h1>
+        <p>Expert financial advisory, transaction support, and strategic financial planning services for businesses in India.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Detail -->
+  <section class="service-detail">
+    <div class="container service-layout">
+
+      <!-- Main Content -->
+      <div class="service-content">
+        <h2>Finance & Transaction Advisory Services in Ahmedabad, Gujarat, India</h2>
+        <p>A quick-changing worldwide environment demands organizations to have both financial stability and liquidity. The correct results depend on continuous rigor in governance, models, and processes across the finance work. We are committed to helping our clients maximize the value of their business portfolio by providing diverse and innovative solutions to the financial needs of their organizations.</p>
+
+        <p>Be it an entirely new project, expansion of a current business, short term funds necessity or funding for working capital in the current business, our team of Project Finance works along with clients to provide customized solutions for their businesses.</p>
+
+        <div style="background: #f8f9fa; padding: 20px; border-left: 4px solid #6c9743; margin: 25px 0;">
+          <p>We provide comprehensive financial advisory services including project feasibility studies, financial projections, business valuations, and transaction support.</p>
+        </div>
+
+        <h2>Our Finance & Transaction Advisory Services</h2>
+        
+        <div class="service-cards">
+          <div class="service-card">
+            <h3>Project Feasibility Study</h3>
+            <p>Comprehensive analysis of project viability, market potential, financial projections, and risk assessment to determine project feasibility.</p>
+          </div>
+          
+          <div class="service-card">
+            <h3>Project Consulting & Financial Projections</h3>
+            <p>Expert guidance on project planning, financial modeling, cash flow projections, and investment analysis for informed decision-making.</p>
+          </div>
+          
+          <div class="service-card">
+            <h3>Business Valuations</h3>
+            <p>Accurate business valuation services using multiple methodologies to determine fair market value for transactions, mergers, or acquisitions.</p>
+          </div>
+          
+          <div class="service-card">
+            <h3>Modeling and Business Planning</h3>
+            <p>Development of comprehensive financial models and business plans to support strategic decision-making and secure funding.</p>
+          </div>
+          
+          <div class="service-card">
+            <h3>Transaction Advisory</h3>
+            <p>End-to-end support for mergers, acquisitions, divestitures, and other complex transactions including due diligence and negotiation support.</p>
+          </div>
+          
+          <div class="service-card">
+            <h3>Financial Due Diligence</h3>
+            <p>Thorough examination of financial records, operations, and compliance matters to identify risks and opportunities in transactions.</p>
+          </div>
+          
+          <div class="service-card">
+            <h3>Availing External Commercial Borrowings</h3>
+            <p>Assistance in securing foreign currency loans and external commercial borrowings in compliance with RBI regulations.</p>
+          </div>
+          
+          <div class="service-card">
+            <h3>Project Profitability Statement</h3>
+            <p>Preparation of detailed profitability analysis and financial statements for projects to assess financial viability.</p>
+          </div>
+          
+          <div class="service-card">
+            <h3>Advisory services for IPO/ SME IPO</h3>
+            <p>Comprehensive guidance for companies planning to go public, including regulatory compliance, documentation, and process management.</p>
+          </div>
+        </div>
+
+        <h2>Project Finance Advisor Consultant in Ahmedabad</h2>
+        <p><strong>#1 Financial Management Advisory Firms India</strong></p>
+        <p>There are hundreds of financial management advisory firms in Ahmedabad, India. N. Gamadia & Co. is one of the leading bank finance for business startup advisory in Ahmedabad and project finance advisor consultant in India. If you are searching for startup project finance consultant in India then you have come to the right place. We are top-rated finance consulting firms in India, startup project finance consultant in Ahmedabad and financial advisory company in Ahmedabad.</p>
+
+        <h2>Financial Advisory Company in India</h2>
+        <p>Searching for the list of financial advisors in India with the goal that you can look for financial assistance for better investment? N. Gamadia & Co. is the best <strong>Financial Advisory Company in Ahmedabad</strong> and <strong>Financial Advisory Company in India</strong> will guide you in an effective manner. Finance is an essential thing which must be overseen and arranged as poor financial planning can arrive you in a difficult situation.</p>
+
+        <h2>Who are Financial Advisory Company in India?</h2>
+        <p>Financial consultants are the individuals who guide their clients in taking different financial decisions. They are productive in the field of finance and have understanding just as wide area of knowledge with respect to factors which influence the financial circumstances in the market.</p>
+
+        <h2>Finance Consulting Firms in India</h2>
+        <p>Regardless of whether a business needs to raise capital for investment purposes, develop through acquisitions or understand its incentive through sale, our group of Financial Advisor can help at each & every stage. We'll enable you to sort out your business, making it quicker and simpler to get the information you need, when you need it.</p>
+
+        <h2>Bank Finance for Business Startup Advisory in India</h2>
+        <p>Securing funds for a startup is perhaps the hardest test an Entrepreneur faces while beginning a new business. With a plenty of funding alternatives available, it is significant for the Entrepreneur to comprehend the pros and cons of each financing philosophy, estimate the amount of funds need, the application of funds, anticipated financial position of the business including the profits produced and develop a methodology – to approach and verify the required funds.</p>
+
+        <h2>Do Banks Provide Loans for Start-Up Business?</h2>
+        <p>Yes, banks and financial institutions give financial help to organizations all phases of the business lifecycle. New businesses can benefit a large group of term loan or working capital or resource upheld loans dependent on their necessities. Banks will give loan even to a begin, in the event that they are satisfied with the business plan, anticipated comes back from the business, the capacity to pay back the loan (through business or something else), management experience and skill and other security provided.</p>
+      </div>
+
+      <!-- Sidebar -->
+      <aside class="service-sidebar">
+        <h3>Our Services</h3>
+        <ul>
+          <li><a href="audit-and-assurance.html">Audit & Assurance</a></li>
+          <li><a href="taxation.html">Taxation</a></li>
+          <li><a href="accounting-advisory.html">Accounting Advisory Services</a></li>
+          <li><a href="finance-transaction.html" class="active">Finance & Transaction Advisory</a></li>
+          <li><a href="femact.html">FEMA & RBI Regulations</a></li>
+          <li><a href="gst-registration.html">GST Registration</a></li>
+          <li><a href="dtaa-advisory.html">DTAA Advisory</a></li>
+          <li><a href="corporate-law.html">Corporate Law Advisory</a></li>
+          <li><a href="other-services.html">Other Services</a></li>
+        </ul>
+        
+        <div style="margin-top: 30px; padding: 20px; background: #234370; color: white; border-radius: 8px;">
+          <h3 style="color: white;">Contact Us</h3>
+          <p>For expert financial advisory services, contact us today:</p>
+          <p><i class="fas fa-phone"></i> +91 98252 05794</p>
+          <p><i class="fas fa-envelope"></i> info@ngamadia.com</p>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>About Us</h3>
+          <p>N. Gamadia & Co. is a leading firm of chartered accountants providing comprehensive financial and business advisory services.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about-us.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="management.html">Management Team</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Info</h3>
+          <p>410, "SHAIL", Opp. Navrangpura Telephone Exchange,<br>
+          Nr. Madhusudan House, Off. C. G. Road,<br>
+          Ahmedabad-380006</p>
+          <p>Phone: (079) 26442206 / 30615664</p>
+          <p>Email: info@ngamadia.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 N. Gamadia & Co. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <a href="#" class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+
+  <!-- JS -->
+  <script>
+    // Mobile Navigation Toggle
+    document.getElementById('navToggle').addEventListener('click', function() {
+      document.getElementById('nav').classList.toggle('active');
+    });
+    
+    // Back to Top Button
+    window.addEventListener('scroll', function() {
+      var backToTop = document.getElementById('backToTop');
+      if (window.pageYOffset > 300) {
+        backToTop.classList.add('visible');
+      } else {
+        backToTop.classList.remove('visible');
+      }
+    });
+    
+    document.getElementById('backToTop').addEventListener('click', function(e) {
+      e.preventDefault();
+      window.scrollTo({top: 0, behavior: 'smooth'});
+    });
+  </script>
+</body>
+</html>

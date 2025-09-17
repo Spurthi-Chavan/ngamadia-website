@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>N. Gamadia & Co. — Contact</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-contact">
+        <a href="tel:+912012345678"><i class="fas fa-phone"></i> +91 20 1234 5678</a>
+        <a href="mailto:info@ngamadia.com"><i class="fas fa-envelope"></i> info@ngamadia.com</a>
+      </div>
+      <div class="topbar-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-logo">NG</div>
+          <div class="brand-text">
+            <div class="brand-name">N. Gamadia & Co.</div>
+            <div class="brand-tagline">CHARTERED ACCOUNTANTS</div>
+          </div>
+        </a>
+        <button class="nav-toggle" id="navToggle">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav" id="nav">
+          <li><a href="index.html">Home</a></li>
+
+          <!-- About Dropdown -->
+          <li class="has-dropdown">
+            <a href="#" class="menu-item" class="menu-item active">About <i class="fas fa-caret-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="About.N.Gamadia & Co.html">About N.Gamadia & Co</a></li>
+              <li><a href="why-ngc.html">Why NGC</a></li>
+              <li><a href="management.html">Management</a></li>
+              <li><a href="team.html">Our Team</a></li>
+            </ul>
+          </li>
+
+          <!-- Services Dropdown (as shown in the image) -->
+          <li class="has-dropdown">
+            <a href="service.html">Services <i class="fas fa-caret-down"></i></a>
+            <div class="dropdown-menu services-dropdown">
+              <div class="dropdown-col">
+                <h4>Services</h4>
+                <ul>
+                  <li><a href="#"><i class="fas fa-chart-pie"></i> Audit & Assessment</a></li>
+                  <li><a href="#"><i class="fas fa-sync-alt"></i> Transform</a></li>
+                  <li><a href="#"><i class="fas fa-calculator"></i> Accounting Advisory Services</a></li>
+                  <li><a href="#"><i class="fas fa-hand-holding-usd"></i> Finance & Transaction Advisory Services</a></li>
+                </ul>
+              </div>
+              <div class="dropdown-col">
+                <h4>More Services</h4>
+                <ul>
+                  <li><a href="FEMA and RBI Regulations.html"><i class="fas fa-balance-scale"></i> FEMA & RBI Regulations</a></li>
+                  <li><a href="gst-services.html"><i class="fas fa-file-invoice-dollar"></i> GST _services</a></li>
+                  <li><a href="other _services.html"><i class="fas fa-cogs"></i> Other Services</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li><a href="team.html">Team</a></li>
+          <li><a href="clients.html">Clients</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!--hero section-->
+  <section class="hero hero-contact">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Contact Us</h1>
+        <p>We're here to help and answer any questions you may have. Reach out to us and we'll respond as soon as we can.</p>
+      </div>
+    </div>
+  </section>
+
+  <!--Map-->
+  <section class="map">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3671.773535953001!2d72.55774187613451!3d23.03208587916708!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e853ac1e5bb95%3A0x1b929668171ff5e2!2sN.%20Gamadia%20%26%20Co!5e0!3m2!1sen!2sin!4v1758046137915!5m2!1sen!2sin" width="2500" height="650" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>"
+    </section>    
+  
+<!-- Contact Section -->
+    <section class="section alt" id="contact">
+        <div class="container">
+            <div class="section-head">
+            </div>
+            
+            <div class="grid-2">
+                <div>
+                    <form class="form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Your Name" required="">
+                            <div class="form-error">Please enter your name</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Your Email" required="">
+                            <div class="form-error">Please enter a valid email</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" class="form-control" placeholder="Your Phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea class="form-control" placeholder="Your Message" required=""></textarea>
+                            <div class="form-error">Please enter your message</div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+                
+                <div class="contact-block">
+                    <h3>Get In Touch</h3>
+                    
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Financial District, Mumbai, Maharashtra 400001</p>
+                        <a href="tel:+912012345678"><i class="fas fa-phone"></i> +91 20 1234 5678</a>
+                        <a href="mailto:info@ngamadia.com"><i class="fas fa-envelope"></i> info@ngamadia.com</a>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                        <p><i class="fas fa-clock"></i> Sat: 10:00 AM - 2:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">
+                        <div class="brand-logo">NG</div>
+                    </div>
+                    <p class="footer-about">N. Gamadia &amp; Co. is a leading firm of Chartered Accountants providing comprehensive financial and business advisory services since 1995.</p>
+                </div>
+                
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="#team"><i class="fas fa-chevron-right"></i> Our Team</a></li>
+                        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Accounting &amp; Bookkeeping</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Tax Planning</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Audit &amp; Assurance</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Business Advisory</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> GST Services</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-heading">Contact Info</h4>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Financial District, Mumbai, Maharashtra 400001</p>
+                        <p><i class="fas fa-phone"></i> +91 20 1234 5678</p>
+                        <p><i class="fas fa-envelope"></i> info@ngamadia.com</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2023 N. Gamadia &amp; Co. Chartered Accountants. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <a href="#" class="back-to-top visible" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+  <!-- JS -->
+  <script src="javasript/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>N. Gamadia & Co. — Our Team</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Reset and Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+    
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+    
+    ul {
+      list-style: none;
+    }
+    
+    /* Top Bar */
+    .topbar {
+      background-color: #1a3a5f;
+      color: white;
+      padding: 8px 0;
+      font-size: 14px;
+    }
+    
+    .topbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .topbar-contact a {
+      margin-right: 20px;
+    }
+    
+    .topbar-contact i, .topbar-social i {
+      margin-right: 5px;
+    }
+    
+    .topbar-social a {
+      margin-left: 15px;
+    }
+    
+    
+    /* Hero Section */
+    .hero {
+      background-color: #1a3a5f;
+      color: white;
+      padding: 80px 0;
+      text-align: center;
+    }
+    
+    .hero-content h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+    
+    .hero-content p {
+      font-size: 18px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    
+    /* Team Section */
+    section {
+      padding: 80px 0;
+    }
+    
+    .team-content {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 50px;
+    }
+    
+    .team-content p {
+      font-size: 18px;
+      color: #555;
+      line-height: 1.8;
+    }
+    
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+    
+    .team-member {
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    
+    .team-member:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+    
+    /* Fixed Image Sizing */
+    .team-img {
+      width: 100%;
+      height: 350px; /* Fixed height */
+      overflow: hidden;
+    }
+    
+    .team-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; /* Ensures images fill the container properly */
+      transition: transform 0.3s;
+    }
+    
+    .team-member:hover .team-img img {
+      transform: scale(1.05);
+    }
+    
+    .team-info {
+      padding: 25px;
+      text-align: center;
+    }
+    
+    .team-info h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: #1a3a5f;
+    }
+    
+    .team-info p {
+      margin-bottom: 8px;
+      color: #666;
+    }
+    
+    .team-info p:first-of-type {
+      font-weight: 600;
+    }
+    
+    .team-info p:last-of-type {
+      font-size: 14px;
+    }
+    
+    .team-social {
+      margin-top: 15px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+    
+    .team-social a {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: #f5f7fa;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s;
+    }
+    
+    .team-social a:hover {
+      background-color: #1a3a5f;
+      color: white;
+    }
+    
+    /* Footer */
+    .footer {
+      background-color: #1a3a5f;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+    
+    /* Back to Top */
+    .back-to-top {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 50px;
+      height: 50px;
+      background-color: #1a3a5f;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    }
+    
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+    
+   
+    
+    @media (max-width: 576px) {
+      .topbar .container {
+        flex-direction: column;
+        gap: 10px;
+      }
+      
+      .topbar-contact, .topbar-social {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      
+      .services-dropdown {
+        padding: 15px;
+      }
+      
+      .hero {
+        padding: 60px 0;
+      }
+      
+      .hero-content h1 {
+        font-size: 32px;
+      }
+      
+      .team-img {
+        height: 250px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-contact">
+        <a href="tel:+912012345678"><i class="fas fa-phone"></i> +91 20 1234 5678</a>
+        <a href="mailto:info@ngamadia.com"><i class="fas fa-envelope"></i> info@ngamadia.com</a>
+      </div>
+      <div class="topbar-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-logo">NG</div>
+          <div class="brand-text">
+            <div class="brand-name">N. Gamadia & Co.</div>
+            <div class="brand-tagline">CHARTERED ACCOUNTANTS</div>
+          </div>
+        </a>
+        <button class="nav-toggle" id="navToggle">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav" id="nav">
+          <li><a href="index.html">Home</a></li>
+
+          <!-- About Dropdown -->
+          <li class="has-dropdown">
+            <a href="#" class="menu-item" class="menu-item active">About <i class="fas fa-caret-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="About.N.Gamadia & Co.html">About N.Gamadia & Co</a></li>
+              <li><a href="why-ngc.html">Why NGC</a></li>
+              <li><a href="management.html">Management</a></li>
+              <li><a href="team.html">Our Team</a></li>
+            </ul>
+          </li>
+
+          <!-- Services Dropdown (as shown in the image) -->
+          <li class="has-dropdown">
+            <a href="service.html">Services <i class="fas fa-caret-down"></i></a>
+            <div class="dropdown-menu services-dropdown">
+              <div class="dropdown-col">
+                <h4>Services</h4>
+                <ul>
+                  <li><a href="#"><i class="fas fa-chart-pie"></i> Audit & Assessment</a></li>
+                  <li><a href="#"><i class="fas fa-sync-alt"></i> Transform</a></li>
+                  <li><a href="#"><i class="fas fa-calculator"></i> Accounting Advisory Services</a></li>
+                  <li><a href="#"><i class="fas fa-hand-holding-usd"></i> Finance & Transaction Advisory Services</a></li>
+                </ul>
+              </div>
+              <div class="dropdown-col">
+                <h4>More Services</h4>
+                <ul>
+                 <li><a href="FEMA and RBI Regulations.html"><i class="fas fa-balance-scale"></i> FEMA & RBI Regulations</a></li>
+                  <li><a href="gst-services.html"><i class="fas fa-file-invoice-dollar"></i> GST _services</a></li>
+                  <li><a href="other _services.html"><i class="fas fa-cogs"></i> Other Services</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li><a href="team.html">Team</a></li>
+          <li><a href="clients.html">Clients</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+   <!--hero section-->
+  <section class="hero hero-contact">
+    <div class="container">
+      <div class="hero-content">
+         <h1>Our Team</h1>
+        <p>Meet our team of experienced professionals dedicated to delivering exceptional financial services.</p>
+      </div>
+    </div>
+  </section>
+  
+  <section>
+    <div class="container">
+      <div class="team-content">
+        <p>Our team comprises qualified Chartered Accountants, Company Secretaries, and financial experts with diverse industry experience. We invest in continuous learning to stay updated with the latest regulations and industry best practices.</p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-member">
+          <div class="team-img">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80" alt="N. Gamadia">
+          </div>
+          <div class="team-info">
+            <h3>N. Gamadia</h3>
+            <p>Principal Partner</p>
+            <p>FCA, DISA, MBA</p>
+            <div class="team-social">
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-member">
+          <div class="team-img">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80" alt="S. Mehta">
+          </div>
+          <div class="team-info">
+            <h3>S. Mehta</h3>
+            <p>Senior Partner</p>
+            <p>FCA, LLB</p>
+            <div class="team-social">
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-member">
+          <div class="team-img">
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=600&q=80" alt="R. Sharma">
+          </div>
+          <div class="team-info">
+            <h3>R. Sharma</h3>
+            <p>Tax Consultant</p>
+            <p>CA, MBA (Taxation)</p>
+            <div class="team-social">
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2023 N. Gamadia & Co. Chartered Accountants. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <a href="#" class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+
+  <!-- JS -->
+  <script>
+    // Navigation Toggle
+    const navToggle = document.getElementById('navToggle');
+    const nav = document.getElementById('nav');
+    
+    navToggle.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+    
+    // Back to Top Button
+    const backToTop = document.getElementById('backToTop');
+    
+    window.addEventListener('scroll', () => {
+      if (window.pageYOffset > 300) {
+        backToTop.classList.add('visible');
+      } else {
+        backToTop.classList.remove('visible');
+      }
+    });
+    
+    backToTop.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>

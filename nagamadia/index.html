@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>N. Gamadia & Co. — Home</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <style>
+     /* Services Dropdown (as shown in image) */
+    .services-dropdown {
+      left: 50%;
+      transform: translateX(-50%) translateY(10px);
+      width: 800px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      padding: 25px;
+    }
+    
+    .services-dropdown .dropdown-col {
+      padding: 0 15px;
+    }
+    
+    .services-dropdown h4 {
+      font-size: 16px;
+      margin-bottom: 15px;
+      color: #1a3a5f;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #eee;
+    }
+    
+    .services-dropdown ul li {
+      margin-bottom: 10px;
+    }
+    
+    .services-dropdown a {
+      display: flex;
+      align-items: center;
+      padding: 8px 0;
+      color: #555;
+      font-size: 14px;
+      transition: all 0.3s;
+    }
+    
+    .services-dropdown a:hover {
+      color: #1a3a5f;
+      transform: translateX(5px);
+    }
+    
+    .services-dropdown a i {
+      margin-right: 10px;
+      color: #1a3a5f;
+    }
+    
+  </style>
+
+  <!-- ✅ Include topbar + header -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-contact">
+        <a href="tel:+912012345678"><i class="fas fa-phone"></i> +91 20 1234 5678</a>
+        <a href="mailto:info@ngamadia.com"><i class="fas fa-envelope"></i> info@ngamadia.com</a>
+      </div>
+      <div class="topbar-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-logo">NG</div>
+          <div class="brand-text">
+            <div class="brand-name">N. Gamadia & Co.</div>
+            <div class="brand-tagline">CHARTERED ACCOUNTANTS</div>
+          </div>
+        </a>
+        <button class="nav-toggle" id="navToggle">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav" id="nav">
+          <li><a href="index.html">Home</a></li>
+
+          <!-- About Dropdown -->
+          <li class="has-dropdown">
+            <a href="#" class="menu-item" class="menu-item active">About <i class="fas fa-caret-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="About.N.Gamadia & Co.html">About N.Gamadia & Co</a></li>
+              <li><a href="why-ngc.html">Why NGC</a></li>
+              <li><a href="management.html">Management</a></li>
+              <li><a href="team.html">Our Team</a></li>
+            </ul>
+          </li>
+
+          <!-- Services Dropdown (as shown in the image) -->
+          <li class="has-dropdown">
+            <a href="service.html">Services <i class="fas fa-caret-down"></i></a>
+            <div class="dropdown-menu services-dropdown">
+              <div class="dropdown-col">
+                <h4>Services</h4>
+                <ul>
+                  <li><a href="#"><i class="fas fa-chart-pie"></i> Audit & Assessment</a></li>
+                  <li><a href="#"><i class="fas fa-sync-alt"></i> Transform</a></li>
+                  <li><a href="#"><i class="fas fa-calculator"></i> Accounting Advisory Services</a></li>
+                  <li><a href="#"><i class="fas fa-hand-holding-usd"></i> Finance & Transaction Advisory Services</a></li>
+                </ul>
+              </div>
+              <div class="dropdown-col">
+                <h4>More Services</h4>
+                <ul>
+                 <li><a href="FEMA and RBI Regulations.html"><i class="fas fa-balance-scale"></i> FEMA & RBI Regulations</a></li>
+                  <li><a href="gst-services.html"><i class="fas fa-file-invoice-dollar"></i> GST _services</a></li>
+                  <li><a href="other _services.html"><i class="fas fa-cogs"></i> Other Services</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li><a href="team.html">Team</a></li>
+          <li><a href="clients.html">Clients</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+  
+  <!-- ✅ Home Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Expert Financial Solutions for Your Business</h1>
+        <p class="hero-subtitle">Trusted Chartered Accountants with over 25 years of experience</p>
+        <div class="hero-tag">Comprehensive Accounting Services</div>
+        <ul class="bullet-list">
+          <li>Tax Planning & Consultation</li>
+          <li>Audit & Assurance Services</li>
+          <li>Business Advisory & Compliance</li>
+          <li>Financial Reporting & Analysis</li>
+        </ul>
+        <div class="cta-group">
+          <a href="contact.html" class="btn btn-primary">Get Consultation <i class="fas fa-arrow-right"></i></a>
+          <a href="service.html" class="btn btn-ghost">Our Services</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2023 N. Gamadia & Co. Chartered Accountants. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+  <script src="javascript/script.js"></script>
+</body>
+</html>

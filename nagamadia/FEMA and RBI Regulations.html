@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FEMA & RBI Regulations | N. Gamadia & Co.</title>
+
+  <!-- Shared Styles -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* Layout for Service Page */
+    .service-layout {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 40px;
+      margin: 60px auto;
+      max-width: 1200px;
+      padding: 0 20px;
+    }
+
+    .service-content h2 {
+      color: #234370;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .service-content p {
+      color: #555;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    .service-content ul {
+      padding-left: 0;
+      list-style: none;
+    }
+
+    .service-content ul li {
+      margin-bottom: 12px;
+      font-size: 15px;
+      color: #333;
+    }
+
+    .service-content ul li i {
+      color: #234370;
+      margin-right: 8px;
+    }
+
+    .service-sidebar {
+      background: #f8f9fa;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      height: fit-content;
+    }
+
+    .service-sidebar h3 {
+      font-size: 20px;
+      margin-bottom: 20px;
+      color: #234370;
+      border-bottom: 2px solid #6c9743;
+      padding-bottom: 8px;
+    }
+
+    .service-sidebar ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .service-sidebar ul li {
+      margin-bottom: 12px;
+    }
+
+    .service-sidebar ul li a {
+      color: #333;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .service-sidebar ul li a:hover,
+    .service-sidebar ul li a.active {
+      color: #6c9743;
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .service-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-contact">
+        <a href="tel:+912012345678"><i class="fas fa-phone"></i> +91 20 1234 5678</a>
+        <a href="mailto:info@ngamadia.com"><i class="fas fa-envelope"></i> info@ngamadia.com</a>
+      </div>
+      <div class="topbar-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-logo">NG</div>
+          <div class="brand-text">
+            <div class="brand-name">N. Gamadia & Co.</div>
+            <div class="brand-tagline">CHARTERED ACCOUNTANTS</div>
+          </div>
+        </a>
+        <button class="nav-toggle" id="navToggle">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav" id="nav">
+          <li><a href="index.html">Home</a></li>
+
+          <!-- About Dropdown -->
+          <li class="has-dropdown">
+            <a href="#" class="menu-item" class="menu-item active">About <i class="fas fa-caret-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="About.N.Gamadia & Co.html">About N.Gamadia & Co</a></li>
+              <li><a href="why-ngc.html">Why NGC</a></li>
+              <li><a href="management.html">Management</a></li>
+              <li><a href="team.html">Our Team</a></li>
+            </ul>
+          </li>
+
+          <!-- Services Dropdown (as shown in the image) -->
+<li class="has-dropdown">
+  <a href="service.html">Services <i class="fas fa-caret-down"></i></a>
+  <div class="dropdown-menu services-dropdown">
+    <div class="dropdown-col">
+      <h4>Services</h4>
+      <ul>
+        <!-- updated href -->
+        <li><a href="audit-assurance.html"><i class="fas fa-chart-pie"></i> Audit & Assurance</a></li>
+        <li><a href="Taxation.html"><i class="fas fa-sync-alt"></i> Taxation</a></li>
+        <li><a href="accounting-advisory.html"><i class="fas fa-calculator"></i> Accounting Advisory Services</a></li>
+        <li><a href="finance-transaction.html"><i class="fas fa-hand-holding-usd"></i> Finance & Transaction Advisory Services</a></li>
+      </ul>
+    </div>
+    <div class="dropdown-col">
+      <h4>More Services</h4>
+      <ul>
+        <li><a href="FEMA and RBI Regulations.html"><i class="fas fa-balance-scale"></i> FEMA & RBI Regulations</a></li>
+                  <li><a href="gst-services.html"><i class="fas fa-file-invoice-dollar"></i> GST _services</a></li>
+                  <li><a href="other _services.html"><i class="fas fa-cogs"></i> Other Services</a></li>
+      </ul>
+    </div>
+  </div>
+</li>
+
+
+          <li><a href="team.html">Team</a></li>
+          <li><a href="clients.html">Clients</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+  
+
+  <!-- Hero Section -->
+  <section class="hero hero-service">
+    <div class="container">
+      <div class="hero-content">
+        <h1>FEMA & RBI Regulations</h1>
+        <p>Expert advisory services for FEMA compliance, RBI regulations, and foreign exchange law consultancy in India.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Detail -->
+  <section class="service-detail">
+    <div class="container service-layout">
+
+      <!-- Main Content -->
+      <div class="service-content">
+        <h2>FEMA & RBI Regulations Services in Ahmedabad, Gujarat, India</h2>
+        <p>We, at <a href="http://www.ngamadia.com/">N. Gamadia & Co.</a>, offer our wide base of clients with an appropriate FEMA Consultant services from India based on high standards of law and legislature. At present, we have engraved a strong position of being a reliable Foreign Exchange Management Act Consultancy based in India. We provide these services strictly in accordance with the industry laid proposals and agreements for avoiding any discrepancies.</p>
+
+        <p>These services include setting up Project office / subsidiaries of foreign companies in India along with FEMA / RBI compliance for inbound and outbound investments. We offer Foreign Exchange Management Act Consultancy that encompasses the entire gamut of foreign exchange law like:</p>
+
+        <ul>
+          <li><i class="fa fa-arrow-circle-right"></i> Advisory on setting up Project Office in India</li>
+          <li><i class="fa fa-arrow-circle-right"></i> Consulting on FDI & Other RBI policies</li>
+          <li><i class="fa fa-arrow-circle-right"></i> Compliances & Filings for Indian Operations</li>
+          <li><i class="fa fa-arrow-circle-right"></i> Setting up company outside India</li>
+          <li><i class="fa fa-arrow-circle-right"></i> Issue of Statutory Certificates under FEMA and RBI regulation</li>
+          <li><i class="fa fa-arrow-circle-right"></i> Advisory for obtaining Import / Export Code</li>
+        </ul>
+      </div>
+
+      <!-- Sidebar -->
+      <aside class="service-sidebar">
+        <h3>Our Services</h3>
+        <ul>
+          <li><a href="audit-assurance.html">Audit & Assurance</a></li>
+          <li><a href="taxation.html">Taxation</a></li>
+          <li><a href="accounting-advisory.html">Accounting Advisory Services</a></li>
+          <li><a href="finance-transaction.html">Finance & Transaction Advisory</a></li>
+          <li><a href="fema-rbi.html" class="active">FEMA & RBI Regulations</a></li>
+          <li><a href="gst-services.html">GST Registration</a></li>
+          <li><a href="dtaa-advisory.html">DTAA Advisory</a></li>
+          <li><a href="corporate-law.html">Corporate Law Advisory</a></li>
+        </ul>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>About Us</h3>
+          <p>N. Gamadia & Co. is a leading firm of chartered accountants providing comprehensive financial and business advisory services.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="management.html">Management Team</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Info</h3>
+          <p>410, "SHAIL", Opp. Navrangpura Telephone Exchange,<br>
+          Nr. Madhusudan House, Off. C. G. Road,<br>
+          Ahmedabad-380006</p>
+          <p>Phone: (079) 26442206 / 30615664</p>
+          <p>Email: info@ngamadia.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2023 N. Gamadia & Co. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <a href="#" class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+
+  <!-- JS -->
+  <script src="javascript/script.js"></script>
+</body>
+</html>

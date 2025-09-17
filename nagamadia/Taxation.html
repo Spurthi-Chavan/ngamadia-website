@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taxation Services | N. Gamadia & Co.</title>
+
+  <!-- Shared Styles -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* Layout for Service Page */
+    .service-layout {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 40px;
+      margin: 60px auto;
+      max-width: 1200px;
+      padding: 0 20px;
+    }
+
+    .service-content h2 {
+      color: #234370;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .service-content h3 {
+      color: #6c9743;
+      margin: 30px 0 15px;
+      font-size: 22px;
+    }
+
+    .service-content p {
+      color: #555;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    .service-sidebar {
+      background: #f8f9fa;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      height: fit-content;
+    }
+
+    .service-sidebar h3 {
+      font-size: 20px;
+      margin-bottom: 20px;
+      color: #234370;
+      border-bottom: 2px solid #6c9743;
+      padding-bottom: 8px;
+    }
+
+    .service-sidebar ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .service-sidebar ul li {
+      margin-bottom: 12px;
+    }
+
+    .service-sidebar ul li a {
+      color: #333;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .service-sidebar ul li a:hover,
+    .service-sidebar ul li a.active {
+      color: #6c9743;
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .service-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-contact">
+        <a href="tel:+912012345678"><i class="fas fa-phone"></i> +91 20 1234 5678</a>
+        <a href="mailto:info@ngamadia.com"><i class="fas fa-envelope"></i> info@ngamadia.com</a>
+      </div>
+      <div class="topbar-social">
+        <a href="https://facebook.com/ngamadiaco" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://twitter.com/ngamadiaco" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://linkedin.com/company/ngamadiaco" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://instagram.com/ngamadiaco" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-logo">NG</div>
+          <div class="brand-text">
+            <div class="brand-name">N. Gamadia & Co.</div>
+            <div class="brand-tagline">CHARTERED ACCOUNTANTS</div>
+          </div>
+        </a>
+        <button class="nav-toggle" id="navToggle">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav" id="nav">
+          <li><a href="index.html">Home</a></li>
+
+          <!-- About Dropdown -->
+          <li class="has-dropdown">
+            <a href="#" class="menu-item" class="menu-item active">About <i class="fas fa-caret-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="About.N.Gamadia & Co.html">About N.Gamadia & Co</a></li>
+              <li><a href="why-ngc.html">Why NGC</a></li>
+              <li><a href="management.html">Management</a></li>
+              <li><a href="team.html">Our Team</a></li>
+            </ul>
+          </li>
+
+          <!-- Services Dropdown (as shown in the image) -->
+<li class="has-dropdown">
+  <a href="service.html">Services <i class="fas fa-caret-down"></i></a>
+  <div class="dropdown-menu services-dropdown">
+    <div class="dropdown-col">
+      <h4>Services</h4>
+      <ul>
+        <!-- updated href -->
+        <li><a href="audit-assurance.html"><i class="fas fa-chart-pie"></i> Audit & Assurance</a></li>
+        <li><a href="Taxation.html"><i class="fas fa-sync-alt"></i> Taxation</a></li>
+        <li><a href="accounting-advisory.html"><i class="fas fa-calculator"></i> Accounting Advisory Services</a></li>
+        <li><a href="finance-transaction.html"><i class="fas fa-hand-holding-usd"></i> Finance & Transaction Advisory Services</a></li>
+      </ul>
+    </div>
+    <div class="dropdown-col">
+      <h4>More Services</h4>
+      <ul>
+        <li><a href="FEMA and RBI Regulations.html"><i class="fas fa-balance-scale"></i> FEMA & RBI Regulations</a></li>
+                  <li><a href="gst-services.html"><i class="fas fa-file-invoice-dollar"></i> GST _services</a></li>
+                  <li><a href="other _services.html"><i class="fas fa-cogs"></i> Other Services</a></li>
+      </ul>
+    </div>
+  </div>
+</li>
+
+
+          <li><a href="team.html">Team</a></li>
+          <li><a href="clients.html">Clients</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero hero-service">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Taxation Services</h1>
+        <p>Expert tax advisory and compliance services to help you navigate complex tax regulations with ease.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Detail -->
+  <section class="service-detail">
+    <div class="container service-layout">
+
+      <!-- Main Content -->
+      <div class="service-content">
+        <h2>Top Tax Services Firms in India</h2>
+        <p>In the ERA of continuous development and growth of Economy, legislators make rapid changes in tax laws, resulting into requirement of continuous updation and interpretation of laws. NGC offers clients a broad range of fully integrated <strong>Top tax services firms in India</strong> and one of the top rated Turbotax Advisory Consultancy in India. Our approach combines insight and innovation from multiple disciplines with business and industry knowledge to help your company excel globally.</p>
+
+        <p>As a #1 Tax Audit Services CA Firm in Ahmedabad, At N. Gamadia and Co., We offer devoted tax advisory services, NRI & International Taxation Service Company India and Tax Filing Companies in India. Expanded guidelines and detailing commitments are time absorbing. N. Gamadia and Co. suggest you on the expanding risk to your organization because of the changing tax assessment condition by dealing with your tax planning in a productive way, or executing your hierarchical change in a proficient way.</p>
+
+        <h3>Best Income Tax Search & Survey Guidance Company India</h3>
+        <p>N. Gamadia & Co. is one of the Best <strong>Tax Filing Companies in India</strong> and Tax Audit Services CA Firm in Ahmedabad. N. Gamadia benchmark and customized answer for lessen the general encumbrance of the client whether they need to do or not. The international tax assessment advisory model is expanding the complexity nature of the customer. The organization gives the rules to the customer about the tax assessment and they give dynamic tax planning to the customer of international taxation services. Every single year we see that service tax …</p>
+      </div>
+
+      <!-- Sidebar -->
+      <aside class="service-sidebar">
+        <h3>Our Services</h3>
+        <ul>
+          <li><a href="#">Audit & Assurance</a></li>
+          <li><a href="taxation.html" class="active">Taxation</a></li>
+          <li><a href="#">Accounting Advisory Services</a></li>
+          <li><a href="#">Finance & Transaction Advisory</a></li>
+          <li><a href="#">FEMA & RBI Regulations</a></li>
+          <li><a href="#">Other Services</a></li>
+          <li><a href="#">GST Registration</a></li>
+          <li><a href="#">DTAA Advisory</a></li>
+          <li><a href="#">Corporate Law Advisory</a></li>
+        </ul>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>About Us</h3>
+          <p>N. Gamadia & Co. is a leading firm of chartered accountants providing comprehensive financial and business advisory services.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="management.html">Management Team</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Info</h3>
+          <p>410, "SHAIL", Opp. Navrangpura Telephone Exchange,<br>
+          Nr. Madhusudan House, Off. C. G. Road,<br>
+          Ahmedabad-380006</p>
+          <p>Phone: (079) 26442206 / 30615664</p>
+          <p>Email: info@ngamadia.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2023 N. Gamadia & Co. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <a href="#" class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+
+  <!-- JS -->
+  <script src="javascript/script.js"></script>
+</body>
+</html>
